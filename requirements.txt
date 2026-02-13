@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+numpy
+rasterio
+geopandas
+shapely
+opencv-python
+python-multipart
